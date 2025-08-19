@@ -1,0 +1,120 @@
+.todo-container {
+  max-width: 650px;
+  margin: 30px auto;
+  padding: 25px;
+  border-radius: 12px;
+  background: #f0f4f8;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+h2 {
+  text-align: center;
+  color: #333;
+}
+
+.todo-add {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.todo-add input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 18px;
+}
+
+.todo-add .btn-add {
+  margin-left: 10px;
+  padding: 12px 18px;
+  border: none;
+  background: #28a745;
+  color: white;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-add:hover { background: #218838; }
+
+.todo-list { list-style: none; padding: 0; }
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+.todo-title {
+  font-size: 17px;
+  flex: 1;
+}
+
+.todo-title.completed { text-decoration: line-through; color: #888; }
+
+button {
+  margin-left: 6px;
+  padding: 7px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.btn-edit { background: #ffc107; color: #333; }
+.btn-edit:hover { background: #e0a800; }
+
+.btn-save { background: #17a2b8; color: white; }
+.btn-save:hover { background: #138496; }
+
+.btn-toggle { background: #6c757d; color: white; }
+.btn-toggle:hover { background: #5a6268; }
+
+.btn-delete { background: #dc3545; color: white; }
+.btn-delete:hover { background: #c82333; }
+
+.message {
+  text-align: center;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  background: #d1ecf1;
+  color: #0c5460;
+  font-weight: bold;
+}
+
+.popup {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  padding: 12px 20px;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: bold;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+  animation: popup-show 0.3s ease-out;
+  z-index: 999;
+}
+
+.popup.success { background-color: #4caf50; }
+.popup.error { background-color: #f44336; }
+
+@keyframes popup-show {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.edit-input {
+  flex: 1;
+  padding: 10px;
+  font-size: 17px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
